@@ -62,7 +62,7 @@ Passionate about modern web development and **cybersecurity**, I focus on writin
 
 - 🤖 **AI Agent Automation Services** (n8n, workflows, API integrations)
 - ⚛️ **Advanced React Patterns** & Performance Tuning
-- 🔒 **Backend Development & Cybersecurity Best Practices**
+- 🔒 **Cybersecurity Best Practices**
 
 ---
 
